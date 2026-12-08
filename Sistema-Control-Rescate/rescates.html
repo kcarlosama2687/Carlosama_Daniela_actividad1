@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Consultar Rescates - Sistema de Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -36,7 +37,7 @@
         <section>
             <h2>Listado de Casos de Rescate</h2>
 
-            <article>
+            <article class="card">
                 <h3>Registro de animales rescatados</h3>
 
                 <p>
@@ -45,7 +46,7 @@
                     ubicación, fecha, responsable y estado actual.
                 </p>
 
-                <table>
+                <div class="table-scroll"><table>
                     <caption>Registro de rescates animales</caption>
 
                     <thead>
@@ -66,7 +67,7 @@
                             <td>Portoviejo</td>
                             <td>2026-11-01</td>
                             <td>Voluntario</td>
-                            <td>Rescatado</td>
+                            <td><span class="badge badge-info">Rescatado</span></td>
                         </tr>
 
                         <tr>
@@ -75,7 +76,7 @@
                             <td>Manta</td>
                             <td>2026-11-03</td>
                             <td>Veterinario</td>
-                            <td>En tratamiento</td>
+                            <td><span class="badge badge-medium">En tratamiento</span></td>
                         </tr>
 
                         <tr>
@@ -84,7 +85,7 @@
                             <td>Chone</td>
                             <td>2026-11-05</td>
                             <td>Veterinario</td>
-                            <td>En adopción</td>
+                            <td><span class="badge badge-neutral">En adopción</span></td>
                         </tr>
 
                         <tr>
@@ -93,10 +94,10 @@
                             <td>Portoviejo</td>
                             <td>2026-11-07</td>
                             <td>Administrador</td>
-                            <td>Adoptado</td>
+                            <td><span class="badge badge-low">Adoptado</span></td>
                         </tr>
                     </tbody>
-                </table>
+                </table></div>
 
                 <p>
                     Nota: Los datos presentados son ficticios
@@ -109,7 +110,7 @@
         <section>
             <h2>Estados de los rescates</h2>
 
-            <article>
+            <article class="card">
                 <h3>Seguimiento de los animales</h3>
 
                 <p>
@@ -144,7 +145,7 @@
         <section>
             <h2>Información del sistema</h2>
 
-            <article>
+            <article class="card">
                 <h3>Gestión de rescates</h3>
 
                 <p>

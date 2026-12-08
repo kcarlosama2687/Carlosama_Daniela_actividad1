@@ -5,47 +5,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Inicio - Sistema de Rescate Animal</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- ACCESIBILIDAD -->
+
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido
+    </a>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+
     <header>
         <h1>Sistema de Control de Rescate y Adopción Animal</h1>
-        <p>Plataforma para la gestión de rescates y adopciones.</p>
+
+        <p>
+            Plataforma para la gestión de rescates y adopciones.
+        </p>
     </header>
 
+    <!-- MENÚ DE NAVEGACIÓN -->
+
     <nav aria-label="Navegación principal">
+
         <ul>
             <li>
-                <a href="index.html" aria-current="page">Inicio</a>
+                <a href="index.html" aria-current="page">
+                    Inicio
+                </a>
             </li>
+
             <li>
-                <a href="reportar.html">Reportar rescate</a>
+                <a href="reportar.html">
+                    Reportar rescate
+                </a>
             </li>
+
             <li>
-                <a href="rescates.html">Consultar rescates</a>
+                <a href="rescates.html">
+                    Consultar rescates
+                </a>
+            </li>
+
+            <li>
+                <a href="#ui-kit">
+                    Componentes UI
+                </a>
             </li>
         </ul>
+
     </nav>
 
-    <main>
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main id="contenido">
+
+        <!-- PRESENTACIÓN DEL SISTEMA -->
 
         <section>
+
             <h2>Bienvenidos al Sistema de Rescate Animal</h2>
 
-            <article>
+            <article class="card">
+
                 <h3>Acerca del sistema</h3>
+
                 <p>
                     Este sistema permite registrar reportes de animales
                     en situación de riesgo, consultar los casos de
                     rescate y facilitar el seguimiento de los procesos
                     de adopción.
                 </p>
+
             </article>
+
         </section>
 
+        <!-- RESUMEN DEL REFUGIO -->
+
         <section>
+
             <h2>Resumen del refugio</h2>
 
             <p>
@@ -53,61 +97,559 @@
                 del funcionamiento del sistema.
             </p>
 
-            <article>
-                <h3>Animales rescatados</h3>
-                <p>Total de casos registrados: 4</p>
-            </article>
+            <div class="summary-grid">
 
-            <article>
-                <h3>Animales en tratamiento</h3>
-                <p>Total de casos: 1</p>
-            </article>
+                <article class="card">
 
-            <article>
-                <h3>Animales en adopción</h3>
-                <p>Total de casos: 1</p>
-            </article>
+                    <h3>Animales rescatados</h3>
 
-            <article>
-                <h3>Animales adoptados</h3>
-                <p>Total de casos: 1</p>
-            </article>
+                    <p>
+                        Total de casos registrados:
+                        <strong class="stat">4</strong>
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Animales en tratamiento</h3>
+
+                    <p>
+                        Total de casos:
+                        <strong class="stat">1</strong>
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Animales en adopción</h3>
+
+                    <p>
+                        Total de casos:
+                        <strong class="stat">1</strong>
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Animales adoptados</h3>
+
+                    <p>
+                        Total de casos:
+                        <strong class="stat">1</strong>
+                    </p>
+
+                </article>
+
+            </div>
+
         </section>
 
+        <!-- SERVICIOS DEL SISTEMA -->
+
         <section>
+
             <h2>Servicios del sistema</h2>
 
-            <article>
-                <h3>Registro de rescates</h3>
+            <div class="demo-grid">
+
+                <article class="card">
+
+                    <h3>Registro de rescates</h3>
+
+                    <p>
+                        Permite ingresar información sobre animales
+                        encontrados en situación de riesgo.
+                    </p>
+
+                    <a href="reportar.html"
+                       class="btn btn-primary">
+                        Registrar un rescate
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Consulta de casos</h3>
+
+                    <p>
+                        Permite visualizar los casos de rescate,
+                        sus responsables y sus estados.
+                    </p>
+
+                    <a href="rescates.html"
+                       class="btn btn-secondary">
+                        Consultar rescates
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             ACTIVIDAD 5
+             LIBRERÍA DE COMPONENTES UI
+             ===================================== -->
+
+        <section id="ui-kit" aria-labelledby="ui-title">
+
+            <h2 id="ui-title">
+                Librería de Componentes UI
+            </h2>
+
+            <p>
+                Design System desarrollado con CSS3 puro,
+                mediante componentes visuales reutilizables,
+                accesibles y adaptables a diferentes dispositivos.
+            </p>
+
+            <!-- 1. PALETA DE COLORES -->
+
+            <article class="card">
+
+                <h3>1. Paleta de colores corporativa</h3>
+
                 <p>
-                    Permite ingresar información sobre animales
-                    encontrados en situación de riesgo.
+                    Colores definidos mediante variables CSS
+                    para mantener una identidad visual consistente.
                 </p>
-                <p>
-                    <a href="reportar.html">Registrar un rescate</a>
-                </p>
+
+                <div class="palette">
+
+                    <div class="swatch primary">
+                        Primario
+                    </div>
+
+                    <div class="swatch secondary">
+                        Secundario
+                    </div>
+
+                    <div class="swatch success">
+                        Éxito
+                    </div>
+
+                    <div class="swatch error">
+                        Error
+                    </div>
+
+                    <div class="swatch warning">
+                        Advertencia
+                    </div>
+
+                </div>
+
             </article>
 
-            <article>
-                <h3>Consulta de casos</h3>
+            <!-- 2. COMPONENTES DE BOTONES -->
+
+            <article class="card">
+
+                <h3>2. Componentes de botones</h3>
+
                 <p>
-                    Permite visualizar los casos de rescate,
-                    sus responsables y sus estados.
+                    Botones reutilizables con estados de interacción
+                    hover y focus.
                 </p>
-                <p>
-                    <a href="rescates.html">Consultar rescates</a>
-                </p>
+
+                <div class="button-group">
+
+                    <a href="reportar.html"
+                       class="btn btn-primary">
+                        Reportar rescate
+                    </a>
+
+                    <a href="rescates.html"
+                       class="btn btn-secondary">
+                        Consultar rescates
+                    </a>
+
+                    <button type="reset"
+                            form="form-demo-ui"
+                            class="btn btn-danger">
+                        Limpiar formulario
+                    </button>
+
+                </div>
+
             </article>
+
+            <!-- 3. COMPONENTES DE FORMULARIOS -->
+
+            <article class="card">
+
+                <h3>3. Componentes de formularios</h3>
+
+                <p>
+                    Campos de entrada con bordes, padding,
+                    etiquetas accesibles y efectos visuales
+                    al recibir el foco.
+                </p>
+
+                <form id="form-demo-ui">
+
+                    <div class="demo-grid">
+
+                        <div class="field">
+
+                            <label for="demo-nombre">
+                                Nombre del animal
+                            </label>
+
+                            <input type="text"
+                                   id="demo-nombre"
+                                   class="form-control"
+                                   placeholder="Ingrese el nombre">
+
+                        </div>
+
+                        <div class="field">
+
+                            <label for="demo-especie">
+                                Especie del animal
+                            </label>
+
+                            <select id="demo-especie"
+                                    class="form-control">
+
+                                <option value="">
+                                    Seleccione una especie
+                                </option>
+
+                                <option value="perro">
+                                    Perro
+                                </option>
+
+                                <option value="gato">
+                                    Gato
+                                </option>
+
+                                <option value="fauna">
+                                    Fauna silvestre
+                                </option>
+
+                                <option value="otro">
+                                    Otro
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label for="demo-ubicacion">
+                            Ubicación del rescate
+                        </label>
+
+                        <input type="text"
+                               id="demo-ubicacion"
+                               class="form-control"
+                               placeholder="Ingrese la ubicación">
+
+                    </div>
+
+                    <div class="field">
+
+                        <label for="demo-urgencia">
+                            Nivel de urgencia
+                        </label>
+
+                        <select id="demo-urgencia"
+                                class="form-control">
+
+                            <option value="">
+                                Seleccione el nivel
+                            </option>
+
+                            <option value="alta">
+                                Alta
+                            </option>
+
+                            <option value="media">
+                                Media
+                            </option>
+
+                            <option value="baja">
+                                Baja
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label for="demo-descripcion">
+                            Descripción del caso
+                        </label>
+
+                        <textarea id="demo-descripcion"
+                                  class="form-control"
+                                  rows="4"
+                                  placeholder="Describa el estado del animal"></textarea>
+
+                    </div>
+
+                    <div class="button-group">
+
+                        <button type="reset"
+                                class="btn btn-danger">
+                            Limpiar campos
+                        </button>
+
+                    </div>
+
+                    <p class="note">
+                        Formulario demostrativo con fines académicos.
+                        Los datos ingresados no se almacenan.
+                    </p>
+
+                </form>
+
+            </article>
+
+            <!-- 4. ALERTAS DE URGENCIA -->
+
+            <article class="card">
+
+                <h3>4. Alertas de urgencia (Badges)</h3>
+
+                <p>
+                    Etiquetas visuales que permiten identificar
+                    rápidamente la prioridad de un rescate.
+                </p>
+
+                <div class="button-group">
+
+                    <span class="badge badge-high">
+                        Urgencia alta
+                    </span>
+
+                    <span class="badge badge-medium">
+                        Urgencia media
+                    </span>
+
+                    <span class="badge badge-low">
+                        Urgencia baja
+                    </span>
+
+                </div>
+
+                <h3>Estados de los rescates</h3>
+
+                <div class="button-group">
+
+                    <span class="badge badge-info">
+                        Rescatado
+                    </span>
+
+                    <span class="badge badge-medium">
+                        En tratamiento
+                    </span>
+
+                    <span class="badge badge-neutral">
+                        En adopción
+                    </span>
+
+                    <span class="badge badge-low">
+                        Adoptado
+                    </span>
+
+                </div>
+
+            </article>
+
+            <!-- 5. TARJETAS DE ANIMALES -->
+
+            <h3>5. Tarjetas de animales (Cards)</h3>
+
+            <p>
+                Componentes reutilizables con sombras,
+                bordes redondeados y distribución adaptable.
+            </p>
+
+            <div class="animal-grid">
+
+                <!-- ANIMAL 1 -->
+
+                <article class="card animal-card">
+
+                    <p class="case-code">
+                        RES-001
+                    </p>
+
+                    <h3>Perro</h3>
+
+                    <p>
+                        <strong>Ubicación:</strong> Portoviejo
+                    </p>
+
+                    <p>
+                        <strong>Fecha:</strong> 01/11/2026
+                    </p>
+
+                    <p>
+                        <strong>Responsable:</strong> Voluntario
+                    </p>
+
+                    <span class="badge badge-info">
+                        Rescatado
+                    </span>
+
+                </article>
+
+                <!-- ANIMAL 2 -->
+
+                <article class="card animal-card">
+
+                    <p class="case-code">
+                        RES-002
+                    </p>
+
+                    <h3>Gato</h3>
+
+                    <p>
+                        <strong>Ubicación:</strong> Manta
+                    </p>
+
+                    <p>
+                        <strong>Fecha:</strong> 03/11/2026
+                    </p>
+
+                    <p>
+                        <strong>Responsable:</strong> Veterinario
+                    </p>
+
+                    <span class="badge badge-medium">
+                        En tratamiento
+                    </span>
+
+                </article>
+
+                <!-- ANIMAL 3 -->
+
+                <article class="card animal-card">
+
+                    <p class="case-code">
+                        RES-003
+                    </p>
+
+                    <h3>Fauna silvestre</h3>
+
+                    <p>
+                        <strong>Ubicación:</strong> Chone
+                    </p>
+
+                    <p>
+                        <strong>Fecha:</strong> 05/11/2026
+                    </p>
+
+                    <p>
+                        <strong>Responsable:</strong> Veterinario
+                    </p>
+
+                    <span class="badge badge-neutral">
+                        En adopción
+                    </span>
+
+                </article>
+
+                <!-- ANIMAL 4 -->
+
+                <article class="card animal-card">
+
+                    <p class="case-code">
+                        RES-004
+                    </p>
+
+                    <h3>Perro</h3>
+
+                    <p>
+                        <strong>Ubicación:</strong> Portoviejo
+                    </p>
+
+                    <p>
+                        <strong>Fecha:</strong> 07/11/2026
+                    </p>
+
+                    <p>
+                        <strong>Responsable:</strong> Administrador
+                    </p>
+
+                    <span class="badge badge-low">
+                        Adoptado
+                    </span>
+
+                </article>
+
+            </div>
+
+            <p class="note">
+                Los casos presentados son ficticios y se utilizan
+                únicamente con fines académicos.
+            </p>
+
+        </section>
+
+        <!-- CARACTERÍSTICAS DEL DESIGN SYSTEM -->
+
+        <section>
+
+            <h2>Características del Design System</h2>
+
+            <article class="card">
+
+                <ul>
+                    <li>Variables CSS mediante :root.</li>
+                    <li>Modelo de cajas border-box.</li>
+                    <li>Selectores avanzados de CSS3.</li>
+                    <li>Pseudoclases hover y focus.</li>
+                    <li>Componentes visuales reutilizables.</li>
+                    <li>Distribución mediante Flexbox y CSS Grid.</li>
+                    <li>Diseño adaptable mediante Media Queries.</li>
+                    <li>Accesibilidad mediante navegación por teclado.</li>
+                    <li>Desarrollo sin frameworks CSS.</li>
+                </ul>
+
+            </article>
+
         </section>
 
     </main>
 
+    <!-- PIE DE PÁGINA -->
+
     <footer>
-        <p>Proyecto académico - Universidad Técnica de Manabí</p>
-        <p>Desarrollo de Sistemas Informáticos</p>
-        <p>Sistema de Control de Rescate y Adopción Animal</p>
+
+        <p>
+            Proyecto académico - Universidad Técnica de Manabí
+        </p>
+
+        <p>
+            Desarrollo de Sistemas Informáticos
+        </p>
+
+        <p>
+            Sistema de Control de Rescate y Adopción Animal
+        </p>
+
+        <p>
+            Actividad 5 - Desarrollo de una Librería de Componentes UI
+        </p>
+
+        <p>
+            Estudiante: Daniela Carlosama
+        </p>
+
     </footer>
 
 </body>
-</html>
 
+</html>

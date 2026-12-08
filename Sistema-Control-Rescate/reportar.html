@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reportar Rescate - Sistema de Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -28,7 +29,7 @@
         <section>
             <h2>Formulario de Registro de Rescate</h2>
 
-            <article>
+            <article class="card">
                 <h3>Registrar un nuevo animal rescatado</h3>
 
                 <p>
@@ -43,19 +44,19 @@
 
                         <p>
                             <label for="nombre">Nombre completo:</label>
-                            <input type="text" id="nombre"
+                            <input class="form-control" type="text" id="nombre"
                                    name="nombre" required minlength="3">
                         </p>
 
                         <p>
                             <label for="correo">Correo electrónico:</label>
-                            <input type="email" id="correo"
+                            <input class="form-control" type="email" id="correo"
                                    name="correo" required>
                         </p>
 
                         <p>
                             <label for="telefono">Teléfono:</label>
-                            <input type="tel" id="telefono"
+                            <input class="form-control" type="tel" id="telefono"
                                    name="telefono"
                                    pattern="[0-9]{10}" maxlength="10"
                                    title="Ingrese 10 dígitos numéricos"
@@ -70,14 +71,14 @@
                             <label for="titulo">
                                 Título del caso o nombre provisional:
                             </label>
-                            <input type="text" id="titulo"
+                            <input class="form-control" type="text" id="titulo"
                                    name="titulo" minlength="3" required>
                         </p>
 
                         <p>
                             <label for="especie">Especie del animal:</label>
 
-                            <select id="especie" name="especie" required>
+                            <select class="form-control" id="especie" name="especie" required>
                                 <option value="">Seleccione una especie</option>
                                 <option value="perro">Perro</option>
                                 <option value="gato">Gato</option>
@@ -87,13 +88,13 @@
 
                         <p>
                             <label for="ubicacion">Ubicación del rescate:</label>
-                            <input type="text" id="ubicacion"
+                            <input class="form-control" type="text" id="ubicacion"
                                    name="ubicacion" minlength="5" required>
                         </p>
 
                         <p>
                             <label for="fecha">Fecha del reporte:</label>
-                            <input type="date" id="fecha"
+                            <input class="form-control" type="date" id="fecha"
                                    name="fecha" required>
                         </p>
 
@@ -126,7 +127,7 @@
                         </p>
 
                         <p>
-                            <textarea id="descripcion"
+                            <textarea class="form-control" id="descripcion"
                                       name="descripcion"
                                       rows="6" cols="45"
                                       minlength="10" required
@@ -136,8 +137,8 @@
                     </fieldset>
 
                     <p>
-                        <button type="submit">Enviar reporte</button>
-                        <button type="reset">Limpiar formulario</button>
+                        <button type="submit" class="btn btn-primary">Enviar reporte</button>
+                        <button type="reset" class="btn btn-danger">Limpiar formulario</button>
                     </p>
 
                 </form>
@@ -147,7 +148,7 @@
         <section>
             <h2>Información importante</h2>
 
-            <article>
+            <article class="card">
                 <h3>Seguimiento de los rescates</h3>
                 <p>
                     El sistema contempla cuatro estados para

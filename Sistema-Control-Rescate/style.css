@@ -508,3 +508,464 @@ tbody tr:hover {
 }
 
 /* FIN DEL DESIGN SYSTEM */
+
+
+/* ==============================================
+   ACTIVIDAD 6
+   IMPLEMENTACIÓN DE DISEÑO ADAPTABLE Y LAYOUT
+   Autora: Daniela Carlosama
+   Universidad Técnica de Manabí
+   ============================================== */
+
+
+/* 1. MODELO DE CAJAS Y DISEÑO FLUIDO */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    width: min(1100px, calc(100% - 2rem));
+    margin: 1.5rem auto;
+}
+
+.page-layout > section {
+    min-width: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header h1 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    overflow-wrap: anywhere;
+}
+
+
+/* 2. MENÚ DE NAVEGACIÓN CON FLEXBOX */
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav li {
+    min-width: 0;
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    text-align: center;
+}
+
+nav a[aria-current="page"] {
+    font-weight: bold;
+}
+
+
+/* 3. DASHBOARD CON CSS GRID */
+
+.dashboard-page .summary-grid,
+.dashboard-page .animal-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+.demo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.summary-grid > .card,
+.animal-grid > .card,
+.demo-grid > .card {
+    margin-bottom: 0;
+}
+
+.card {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.stat {
+    display: block;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: bold;
+}
+
+.palette {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+    gap: 10px;
+}
+
+
+/* 4. LAYOUT DE LA PÁGINA REPORTAR */
+
+.report-page .page-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: start;
+    align-content: start;
+    gap: 24px;
+}
+
+.report-page main > section + section {
+    margin-top: 0;
+}
+
+
+/* 5. FORMULARIOS ADAPTABLES */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.form-grid > .field,
+.form-grid > fieldset {
+    min-width: 0;
+    margin: 0;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.form-control {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 44px;
+    font-size: 1rem;
+}
+
+fieldset {
+    min-width: 0;
+    max-width: 100%;
+}
+
+legend {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+textarea {
+    width: 100%;
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+
+/* 6. COMPONENTES DE URGENCIA */
+
+.urgency-group > p {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.urgency-group input[type="radio"] {
+    flex-shrink: 0;
+}
+
+
+/* 7. BOTONES RESPONSIVOS CON FLEXBOX */
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    max-width: 100%;
+    text-align: center;
+    white-space: normal;
+}
+
+
+/* 8. LAYOUT DE LA PÁGINA RESCATES */
+
+.rescues-page .page-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    align-content: start;
+    gap: 20px;
+}
+
+.rescues-page main > section + section {
+    margin-top: 0;
+}
+
+
+/* 9. TABLAS RESPONSIVAS */
+
+.table-scroll {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+.rescues-table {
+    width: 100%;
+    min-width: 690px;
+    border-collapse: collapse;
+}
+
+.rescues-table th,
+.rescues-table td {
+    padding: 12px;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.rescues-table caption {
+    padding: 12px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.table-scroll:focus-visible {
+    outline: 3px solid var(--focus, #1d4ed8);
+    outline-offset: 3px;
+}
+
+.mobile-table-note {
+    display: none;
+}
+
+
+/* 10. MEDIA QUERY PARA TABLETS
+   Pantallas de hasta 900 píxeles
+   ============================================== */
+
+@media screen and (max-width: 900px) {
+
+    .dashboard-page .summary-grid,
+    .dashboard-page .animal-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .report-page .page-layout,
+    .rescues-page .page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 24px 16px;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    .mobile-table-note {
+        display: block;
+    }
+
+}
+
+
+/* 11. MEDIA QUERY PARA CELULARES
+   Pantallas de hasta 600 píxeles
+   ============================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* Encabezado */
+
+    header {
+        padding: 20px 12px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    /* Contenedor principal */
+
+    main {
+        width: calc(100% - 24px);
+        margin: 12px auto;
+    }
+
+    /* Navegación */
+
+    nav ul {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+        padding: 8px 12px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+        padding: 10px 6px;
+    }
+
+    /* Tarjetas en una sola columna */
+
+    .dashboard-page .summary-grid,
+    .dashboard-page .animal-grid,
+    .demo-grid,
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    /* Paleta de colores */
+
+    .palette {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Formularios */
+
+    fieldset {
+        padding: 12px;
+    }
+
+    .report-page .page-layout,
+    .rescues-page .page-layout {
+        gap: 16px;
+    }
+
+    .form-control {
+        font-size: 1rem;
+    }
+
+    /* Botones en formato vertical */
+
+    .button-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .button-group .btn {
+        width: 100%;
+    }
+
+    .button-group .badge {
+        align-self: flex-start;
+    }
+
+    /* Tabla con desplazamiento horizontal */
+
+    .table-scroll {
+        overflow-x: auto;
+    }
+
+    .mobile-table-note {
+        display: block;
+        font-size: 0.85rem;
+    }
+
+    .rescues-table th,
+    .rescues-table td {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    /* Pie de página */
+
+    footer {
+        padding: 20px 12px;
+        text-align: center;
+        font-size: 0.8rem;
+    }
+
+}
+
+
+/* 12. MEDIA QUERY PARA CELULARES PEQUEÑOS
+   Pantallas de hasta 360 píxeles
+   ============================================== */
+
+@media screen and (max-width: 360px) {
+
+    nav ul {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .palette {
+        grid-template-columns: 1fr;
+    }
+
+    .urgency-group > p {
+        display: flex;
+    }
+
+}
+
+
+/* 13. ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+
+/* ==============================================
+   FIN DE LA ACTIVIDAD 6
+   DISEÑO WEB RESPONSIVO
+   ============================================== */

@@ -3,52 +3,42 @@
 <html lang="es">
 
 <head>
-
     <meta charset="UTF-8">
 
-    <!-- ACTIVIDAD 6: Diseño adaptable -->
+    <!-- Actividad 6: Diseño adaptable -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Reportar Rescate - Sistema de Rescate Animal</title>
+    <title>Dashboard - Sistema de Rescate Animal</title>
 
-    <!-- Librería de estilos CSS -->
+    <!-- Vinculación de la librería de estilos CSS -->
     <link rel="stylesheet" href="style.css">
-
 </head>
 
-<body class="report-page">
+<body class="dashboard-page">
 
-    <!-- ACCESIBILIDAD -->
+    <!-- Accesibilidad -->
     <a class="skip-link" href="#contenido">
         Saltar al contenido
     </a>
 
-    <!-- ENCABEZADO PRINCIPAL -->
-
+    <!-- Encabezado principal -->
     <header>
-
         <h1>Sistema de Control de Rescate y Adopción Animal</h1>
 
-        <p>
-            Plataforma para el registro y seguimiento de rescates.
-        </p>
-
+        <p>Plataforma para la gestión de rescates y adopciones.</p>
     </header>
 
-    <!-- MENÚ DE NAVEGACIÓN RESPONSIVO -->
-
+    <!-- Menú de navegación responsivo -->
     <nav aria-label="Navegación principal">
-
         <ul>
-
             <li>
-                <a href="index.html">
+                <a href="index.html" aria-current="page">
                     Dashboard
                 </a>
             </li>
 
             <li>
-                <a href="reportar.html" aria-current="page">
+                <a href="reportar.html">
                     Reportar rescate
                 </a>
             </li>
@@ -64,387 +54,479 @@
                     Componentes UI
                 </a>
             </li>
-
         </ul>
-
     </nav>
 
-    <!-- CONTENIDO PRINCIPAL -->
-
+    <!-- Contenido principal -->
     <main id="contenido" class="page-layout">
 
-        <!-- FORMULARIO DE REGISTRO -->
-
+        <!-- Presentación del sistema -->
         <section>
-
-            <h2>Formulario de Registro de Rescate</h2>
+            <h2>Dashboard del Sistema de Rescate Animal</h2>
 
             <article class="card">
-
-                <h3>Registrar un nuevo animal rescatado</h3>
+                <h3>Acerca del sistema</h3>
 
                 <p>
-                    Complete la siguiente información para reportar
-                    un animal que se encuentre en situación de riesgo.
+                    Este sistema permite registrar reportes de animales
+                    en situación de riesgo, consultar los casos de
+                    rescate y facilitar el seguimiento de los procesos
+                    de adopción.
+                </p>
+            </article>
+        </section>
+
+        <!-- Resumen del refugio -->
+        <section>
+            <h2>Resumen del refugio</h2>
+
+            <p>
+                Los siguientes datos son ejemplos académicos
+                del funcionamiento del sistema.
+            </p>
+
+            <!-- Distribución adaptable mediante CSS Grid -->
+            <div class="summary-grid">
+
+                <article class="card">
+                    <h3>Animales rescatados</h3>
+                    <p>Total de casos registrados:</p>
+                    <strong class="stat">4</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Animales en tratamiento</h3>
+                    <p>Total de casos:</p>
+                    <strong class="stat">1</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Animales en adopción</h3>
+                    <p>Total de casos:</p>
+                    <strong class="stat">1</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Animales adoptados</h3>
+                    <p>Total de casos:</p>
+                    <strong class="stat">1</strong>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Servicios del sistema -->
+        <section>
+            <h2>Servicios del sistema</h2>
+
+            <div class="demo-grid">
+
+                <article class="card">
+                    <h3>Registro de rescates</h3>
+
+                    <p>
+                        Permite ingresar información sobre animales
+                        encontrados en situación de riesgo.
+                    </p>
+
+                    <a href="reportar.html" class="btn btn-primary">
+                        Registrar un rescate
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Consulta de casos</h3>
+
+                    <p>
+                        Permite visualizar los casos de rescate,
+                        sus responsables y sus estados.
+                    </p>
+
+                    <a href="rescates.html" class="btn btn-secondary">
+                        Consultar rescates
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =====================================
+             LIBRERÍA DE COMPONENTES UI
+             ACTIVIDADES 5 Y 6
+             ===================================== -->
+
+        <section id="ui-kit" aria-labelledby="ui-title">
+
+            <h2 id="ui-title">Librería de Componentes UI</h2>
+
+            <p>
+                Design System desarrollado con CSS3 puro,
+                mediante componentes visuales reutilizables,
+                accesibles y adaptables a diferentes dispositivos.
+            </p>
+
+            <!-- 1. Paleta de colores -->
+            <article class="card">
+
+                <h3>1. Paleta de colores corporativa</h3>
+
+                <p>
+                    Colores definidos mediante variables CSS
+                    para mantener una identidad visual consistente.
                 </p>
 
-                <p class="note">
-                    Todos los campos del formulario son obligatorios.
+                <div class="palette">
+
+                    <div class="swatch primary">
+                        Primario
+                    </div>
+
+                    <div class="swatch secondary">
+                        Secundario
+                    </div>
+
+                    <div class="swatch success">
+                        Éxito
+                    </div>
+
+                    <div class="swatch error">
+                        Error
+                    </div>
+
+                    <div class="swatch warning">
+                        Advertencia
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- 2. Componentes de botones -->
+            <article class="card">
+
+                <h3>2. Componentes de botones</h3>
+
+                <p>
+                    Botones reutilizables con estados de
+                    interacción hover y focus.
                 </p>
 
-                <form action="#" method="get" class="report-form">
+                <!-- Distribución mediante Flexbox -->
+                <div class="button-group">
 
-                    <!-- DATOS DEL REPORTANTE -->
+                    <a href="reportar.html" class="btn btn-primary">
+                        Reportar rescate
+                    </a>
 
-                    <fieldset>
+                    <a href="rescates.html" class="btn btn-secondary">
+                        Consultar rescates
+                    </a>
 
-                        <legend>Datos del reportante</legend>
+                    <button type="reset"
+                            form="form-demo-ui"
+                            class="btn btn-danger">
+                        Limpiar formulario
+                    </button>
 
-                        <!-- Distribución mediante CSS Grid -->
+                </div>
+            </article>
 
-                        <div class="form-grid">
+            <!-- 3. Componentes de formularios -->
+            <article class="card">
 
-                            <p class="field">
+                <h3>3. Componentes de formularios</h3>
 
-                                <label for="nombre">
-                                    Nombre completo:
-                                </label>
+                <p>
+                    Campos de entrada con bordes, etiquetas
+                    accesibles y efectos visuales al recibir el foco.
+                </p>
 
-                                <input
-                                    type="text"
-                                    id="nombre"
-                                    name="nombre"
-                                    class="form-control"
-                                    placeholder="Ingrese su nombre"
-                                    minlength="3"
-                                    required>
+                <form id="form-demo-ui">
 
-                            </p>
+                    <div class="demo-grid">
 
-                            <p class="field">
+                        <div class="field">
 
-                                <label for="correo">
-                                    Correo electrónico:
-                                </label>
+                            <label for="demo-nombre">
+                                Nombre del animal
+                            </label>
 
-                                <input
-                                    type="email"
-                                    id="correo"
-                                    name="correo"
-                                    class="form-control"
-                                    placeholder="ejemplo@correo.com"
-                                    required>
-
-                            </p>
-
-                            <p class="field full-width">
-
-                                <label for="telefono">
-                                    Teléfono:
-                                </label>
-
-                                <input
-                                    type="tel"
-                                    id="telefono"
-                                    name="telefono"
-                                    class="form-control"
-                                    placeholder="0999999999"
-                                    maxlength="10"
-                                    pattern="[0-9]{10}"
-                                    title="Ingrese 10 dígitos numéricos"
-                                    required>
-
-                            </p>
+                            <input
+                                type="text"
+                                id="demo-nombre"
+                                class="form-control"
+                                placeholder="Ingrese el nombre">
 
                         </div>
 
-                    </fieldset>
+                        <div class="field">
 
-                    <!-- DATOS DEL ANIMAL -->
+                            <label for="demo-especie">
+                                Especie del animal
+                            </label>
 
-                    <fieldset>
+                            <select
+                                id="demo-especie"
+                                class="form-control">
 
-                        <legend>Datos del animal rescatado</legend>
+                                <option value="">
+                                    Seleccione una especie
+                                </option>
 
-                        <div class="form-grid">
+                                <option value="perro">Perro</option>
+                                <option value="gato">Gato</option>
+                                <option value="fauna">Fauna silvestre</option>
+                                <option value="otro">Otro</option>
 
-                            <p class="field">
-
-                                <label for="titulo">
-                                    Título del caso o nombre provisional:
-                                </label>
-
-                                <input
-                                    type="text"
-                                    id="titulo"
-                                    name="titulo"
-                                    class="form-control"
-                                    placeholder="Nombre del caso"
-                                    minlength="3"
-                                    required>
-
-                            </p>
-
-                            <p class="field">
-
-                                <label for="especie">
-                                    Especie del animal:
-                                </label>
-
-                                <select
-                                    id="especie"
-                                    name="especie"
-                                    class="form-control"
-                                    required>
-
-                                    <option value="">
-                                        Seleccione una especie
-                                    </option>
-
-                                    <option value="perro">
-                                        Perro
-                                    </option>
-
-                                    <option value="gato">
-                                        Gato
-                                    </option>
-
-                                    <option value="fauna">
-                                        Fauna silvestre
-                                    </option>
-
-                                    <option value="otro">
-                                        Otro
-                                    </option>
-
-                                </select>
-
-                            </p>
-
-                            <p class="field">
-
-                                <label for="ubicacion">
-                                    Ubicación del rescate:
-                                </label>
-
-                                <input
-                                    type="text"
-                                    id="ubicacion"
-                                    name="ubicacion"
-                                    class="form-control"
-                                    placeholder="Ciudad, sector o dirección"
-                                    minlength="5"
-                                    required>
-
-                            </p>
-
-                            <p class="field">
-
-                                <label for="fecha">
-                                    Fecha del reporte:
-                                </label>
-
-                                <input
-                                    type="date"
-                                    id="fecha"
-                                    name="fecha"
-                                    class="form-control"
-                                    required>
-
-                            </p>
-
-                            <!-- NIVEL DE URGENCIA -->
-
-                            <fieldset class="urgency-group full-width">
-
-                                <legend>
-                                    Nivel de urgencia médica
-                                </legend>
-
-                                <p>
-
-                                    <input
-                                        type="radio"
-                                        id="alta"
-                                        name="urgencia"
-                                        value="alta"
-                                        required>
-
-                                    <label for="alta" class="badge badge-high">
-                                        Alta
-                                    </label>
-
-                                </p>
-
-                                <p>
-
-                                    <input
-                                        type="radio"
-                                        id="media"
-                                        name="urgencia"
-                                        value="media">
-
-                                    <label for="media" class="badge badge-medium">
-                                        Media
-                                    </label>
-
-                                </p>
-
-                                <p>
-
-                                    <input
-                                        type="radio"
-                                        id="baja"
-                                        name="urgencia"
-                                        value="baja">
-
-                                    <label for="baja" class="badge badge-low">
-                                        Baja
-                                    </label>
-
-                                </p>
-
-                            </fieldset>
-
-                            <!-- DESCRIPCIÓN DEL RESCATE -->
-
-                            <p class="field full-width">
-
-                                <label for="descripcion">
-                                    Descripción detallada del estado del animal:
-                                </label>
-
-                                <textarea
-                                    id="descripcion"
-                                    name="descripcion"
-                                    class="form-control"
-                                    rows="6"
-                                    minlength="10"
-                                    placeholder="Describa cómo encontró al animal, su estado físico y las condiciones del rescate."
-                                    required></textarea>
-
-                            </p>
+                            </select>
 
                         </div>
 
-                    </fieldset>
+                    </div>
 
-                    <!-- BOTONES RESPONSIVOS MEDIANTE FLEXBOX -->
+                    <div class="field">
+
+                        <label for="demo-ubicacion">
+                            Ubicación del rescate
+                        </label>
+
+                        <input
+                            type="text"
+                            id="demo-ubicacion"
+                            class="form-control"
+                            placeholder="Ingrese la ubicación">
+
+                    </div>
+
+                    <div class="field">
+
+                        <label for="demo-urgencia">
+                            Nivel de urgencia
+                        </label>
+
+                        <select
+                            id="demo-urgencia"
+                            class="form-control">
+
+                            <option value="">
+                                Seleccione el nivel
+                            </option>
+
+                            <option value="alta">Alta</option>
+                            <option value="media">Media</option>
+                            <option value="baja">Baja</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label for="demo-descripcion">
+                            Descripción del caso
+                        </label>
+
+                        <textarea
+                            id="demo-descripcion"
+                            class="form-control"
+                            rows="4"
+                            placeholder="Describa el estado del animal"></textarea>
+
+                    </div>
 
                     <div class="button-group">
 
-                        <button
-                            type="submit"
-                            class="btn btn-primary">
-
-                            Enviar reporte
-
-                        </button>
-
-                        <button
-                            type="reset"
-                            class="btn btn-danger">
-
-                            Limpiar formulario
-
+                        <button type="reset" class="btn btn-danger">
+                            Limpiar campos
                         </button>
 
                     </div>
 
                     <p class="note">
-                        Formulario demostrativo desarrollado con fines
-                        académicos. No almacena información en una
-                        base de datos. Utilice únicamente datos ficticios.
+                        Formulario demostrativo con fines académicos.
+                        Los datos ingresados no se almacenan.
                     </p>
 
                 </form>
 
             </article>
 
-        </section>
-
-        <!-- PANEL DE INFORMACIÓN COMPLEMENTARIA -->
-
-        <section class="support-panel">
-
-            <h2>Información importante</h2>
-
+            <!-- 4. Alertas de urgencia -->
             <article class="card">
 
-                <h3>Seguimiento de los rescates</h3>
+                <h3>4. Alertas de urgencia (Badges)</h3>
 
                 <p>
-                    El sistema contempla cuatro estados para
-                    el seguimiento de los animales rescatados.
+                    Etiquetas visuales que permiten identificar
+                    rápidamente la prioridad de un rescate.
                 </p>
 
-                <p>
+                <div class="button-group">
+
+                    <span class="badge badge-high">
+                        Urgencia alta
+                    </span>
+
+                    <span class="badge badge-medium">
+                        Urgencia media
+                    </span>
+
+                    <span class="badge badge-low">
+                        Urgencia baja
+                    </span>
+
+                </div>
+
+                <h3>Estados de los rescates</h3>
+
+                <div class="button-group">
+
                     <span class="badge badge-info">
                         Rescatado
                     </span>
-                </p>
 
-                <p>
                     <span class="badge badge-medium">
                         En tratamiento
                     </span>
-                </p>
 
-                <p>
                     <span class="badge badge-neutral">
                         En adopción
                     </span>
-                </p>
 
-                <p>
                     <span class="badge badge-low">
                         Adoptado
                     </span>
-                </p>
 
-                <a href="rescates.html" class="btn btn-secondary">
-
-                    Consultar rescates
-
-                </a>
+                </div>
 
             </article>
 
-            <!-- INFORMACIÓN SOBRE URGENCIAS -->
+            <!-- 5. Tarjetas de animales -->
+
+            <h3>5. Tarjetas de animales (Cards)</h3>
+
+            <p>
+                Componentes reutilizables con sombras,
+                bordes redondeados y distribución adaptable.
+            </p>
+
+            <!-- Grid adaptable para escritorio, tablet y celular -->
+            <div class="animal-grid">
+
+                <!-- Animal 1 -->
+                <article class="card animal-card">
+
+                    <p class="case-code">RES-001</p>
+
+                    <h3>Perro</h3>
+
+                    <p><strong>Ubicación:</strong> Portoviejo</p>
+
+                    <p><strong>Fecha:</strong> 01/11/2026</p>
+
+                    <p><strong>Responsable:</strong> Voluntario</p>
+
+                    <span class="badge badge-info">
+                        Rescatado
+                    </span>
+
+                </article>
+
+                <!-- Animal 2 -->
+                <article class="card animal-card">
+
+                    <p class="case-code">RES-002</p>
+
+                    <h3>Gato</h3>
+
+                    <p><strong>Ubicación:</strong> Manta</p>
+
+                    <p><strong>Fecha:</strong> 03/11/2026</p>
+
+                    <p><strong>Responsable:</strong> Veterinario</p>
+
+                    <span class="badge badge-medium">
+                        En tratamiento
+                    </span>
+
+                </article>
+
+                <!-- Animal 3 -->
+                <article class="card animal-card">
+
+                    <p class="case-code">RES-003</p>
+
+                    <h3>Fauna silvestre</h3>
+
+                    <p><strong>Ubicación:</strong> Chone</p>
+
+                    <p><strong>Fecha:</strong> 05/11/2026</p>
+
+                    <p><strong>Responsable:</strong> Veterinario</p>
+
+                    <span class="badge badge-neutral">
+                        En adopción
+                    </span>
+
+                </article>
+
+                <!-- Animal 4 -->
+                <article class="card animal-card">
+
+                    <p class="case-code">RES-004</p>
+
+                    <h3>Perro</h3>
+
+                    <p><strong>Ubicación:</strong> Portoviejo</p>
+
+                    <p><strong>Fecha:</strong> 07/11/2026</p>
+
+                    <p><strong>Responsable:</strong> Administrador</p>
+
+                    <span class="badge badge-low">
+                        Adoptado
+                    </span>
+
+                </article>
+
+            </div>
+
+            <p class="note">
+                Los casos presentados son ficticios y se utilizan
+                únicamente con fines académicos.
+            </p>
+
+        </section>
+
+        <!-- Características del Design System -->
+        <section>
+
+            <h2>Características del Design System</h2>
 
             <article class="card">
 
-                <h3>Niveles de urgencia</h3>
+                <ul>
+                    <li>Variables CSS mediante :root.</li>
 
-                <p>
-                    <span class="badge badge-high">Alta</span>
-                    Requiere atención inmediata.
-                </p>
+                    <li>Modelo de cajas border-box.</li>
 
-                <p>
-                    <span class="badge badge-medium">Media</span>
-                    Requiere evaluación o seguimiento.
-                </p>
+                    <li>Selectores avanzados de CSS3.</li>
 
-                <p>
-                    <span class="badge badge-low">Baja</span>
-                    El animal se encuentra aparentemente estable.
-                </p>
+                    <li>Pseudoclases hover y focus.</li>
 
-            </article>
+                    <li>Componentes visuales reutilizables.</li>
 
-            <!-- INFORMACIÓN DEL DISEÑO RESPONSIVO -->
+                    <li>Distribución mediante Flexbox y CSS Grid.</li>
 
-            <article class="card">
+                    <li>Diseño adaptable mediante Media Queries.</li>
 
-                <h3>Diseño adaptable</h3>
+                    <li>Layout fluido para diferentes pantallas.</li>
 
-                <p>
-                    El formulario utiliza componentes reutilizables
-                    del UI Kit, CSS Grid, Flexbox y Media Queries
-                    para facilitar su visualización en computadoras,
-                    tablets y dispositivos móviles.
-                </p>
+                    <li>Adaptación para computadoras, tablets y celulares.</li>
+
+                    <li>Accesibilidad mediante navegación por teclado.</li>
+
+                    <li>Desarrollo sin frameworks CSS.</li>
+                </ul>
 
             </article>
 
@@ -452,29 +534,18 @@
 
     </main>
 
-    <!-- PIE DE PÁGINA -->
-
+    <!-- Pie de página -->
     <footer>
 
-        <p>
-            Proyecto académico - Universidad Técnica de Manabí
-        </p>
+        <p>Proyecto académico - Universidad Técnica de Manabí</p>
 
-        <p>
-            Desarrollo de Sistemas Informáticos
-        </p>
+        <p>Desarrollo de Sistemas Informáticos</p>
 
-        <p>
-            Sistema de Control de Rescate y Adopción Animal
-        </p>
+        <p>Sistema de Control de Rescate y Adopción Animal</p>
 
-        <p>
-            Actividad 6 - Implementación de Diseño Adaptable y Layout
-        </p>
+        <p>Actividad 6 - Implementación de Diseño Adaptable y Layout</p>
 
-        <p>
-            Estudiante: Daniela Carlosama
-        </p>
+        <p>Estudiante: Daniela Carlosama</p>
 
     </footer>
 

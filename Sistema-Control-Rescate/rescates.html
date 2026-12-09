@@ -3,41 +3,80 @@
 <html lang="es">
 
 <head>
+
     <meta charset="UTF-8">
+
+    <!-- Actividad 6: Diseño adaptable -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Consultar Rescates - Sistema de Rescate Animal</title>
+
+    <!-- Vinculación de la librería CSS -->
     <link rel="stylesheet" href="style.css">
+
 </head>
 
-<body>
+<body class="rescues-page">
 
+    <!-- Accesibilidad -->
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido
+    </a>
+
+    <!-- Encabezado principal -->
     <header>
+
         <h1>Sistema de Control de Rescate y Adopción Animal</h1>
-        <p>Consulta y seguimiento de los casos de rescate.</p>
+
+        <p>
+            Consulta y seguimiento de los casos de rescate.
+        </p>
+
     </header>
 
+    <!-- Menú de navegación responsivo -->
     <nav aria-label="Navegación principal">
+
         <ul>
+
             <li>
-                <a href="index.html">Inicio</a>
+                <a href="index.html">
+                    Dashboard
+                </a>
             </li>
+
             <li>
-                <a href="reportar.html">Reportar rescate</a>
+                <a href="reportar.html">
+                    Reportar rescate
+                </a>
             </li>
+
             <li>
                 <a href="rescates.html" aria-current="page">
                     Consultar rescates
                 </a>
             </li>
+
+            <li>
+                <a href="index.html#ui-kit">
+                    Componentes UI
+                </a>
+            </li>
+
         </ul>
+
     </nav>
 
-    <main>
+    <!-- Contenido principal -->
+    <main id="contenido" class="page-layout">
 
-        <section>
+        <!-- Listado de rescates -->
+        <section class="full-width">
+
             <h2>Listado de Casos de Rescate</h2>
 
             <article class="card">
+
                 <h3>Registro de animales rescatados</h3>
 
                 <p>
@@ -46,71 +85,173 @@
                     ubicación, fecha, responsable y estado actual.
                 </p>
 
-                <div class="table-scroll"><table>
-                    <caption>Registro de rescates animales</caption>
-
-                    <thead>
-                        <tr>
-                            <th scope="col">Código</th>
-                            <th scope="col">Especie</th>
-                            <th scope="col">Ubicación</th>
-                            <th scope="col">Fecha</th>
-                            <th scope="col">Responsable</th>
-                            <th scope="col">Estado</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-                        <tr>
-                            <th scope="row">RES-001</th>
-                            <td>Perro</td>
-                            <td>Portoviejo</td>
-                            <td>2026-11-01</td>
-                            <td>Voluntario</td>
-                            <td><span class="badge badge-info">Rescatado</span></td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">RES-002</th>
-                            <td>Gato</td>
-                            <td>Manta</td>
-                            <td>2026-11-03</td>
-                            <td>Veterinario</td>
-                            <td><span class="badge badge-medium">En tratamiento</span></td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">RES-003</th>
-                            <td>Fauna silvestre</td>
-                            <td>Chone</td>
-                            <td>2026-11-05</td>
-                            <td>Veterinario</td>
-                            <td><span class="badge badge-neutral">En adopción</span></td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">RES-004</th>
-                            <td>Perro</td>
-                            <td>Portoviejo</td>
-                            <td>2026-11-07</td>
-                            <td>Administrador</td>
-                            <td><span class="badge badge-low">Adoptado</span></td>
-                        </tr>
-                    </tbody>
-                </table></div>
-
-                <p>
-                    Nota: Los datos presentados son ficticios
-                    y se utilizan únicamente con fines académicos.
+                <p class="note mobile-table-note">
+                    En pantallas pequeñas, desliza horizontalmente
+                    la tabla para consultar todas las columnas.
                 </p>
 
+                <!-- Contenedor adaptable de la tabla -->
+                <div
+                    class="table-scroll"
+                    role="region"
+                    aria-label="Tabla de rescates con desplazamiento horizontal"
+                    tabindex="0">
+
+                    <table class="rescues-table">
+
+                        <caption>
+                            Registro de rescates animales
+                        </caption>
+
+                        <thead>
+
+                            <tr>
+
+                                <th scope="col">Código</th>
+
+                                <th scope="col">Especie</th>
+
+                                <th scope="col">Ubicación</th>
+
+                                <th scope="col">Fecha</th>
+
+                                <th scope="col">Responsable</th>
+
+                                <th scope="col">Estado</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <!-- Caso de rescate 001 -->
+                            <tr>
+
+                                <th scope="row">RES-001</th>
+
+                                <td>Perro</td>
+
+                                <td>Portoviejo</td>
+
+                                <td>2026-11-01</td>
+
+                                <td>Voluntario</td>
+
+                                <td>
+
+                                    <span class="badge badge-info">
+                                        Rescatado
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <!-- Caso de rescate 002 -->
+                            <tr>
+
+                                <th scope="row">RES-002</th>
+
+                                <td>Gato</td>
+
+                                <td>Manta</td>
+
+                                <td>2026-11-03</td>
+
+                                <td>Veterinario</td>
+
+                                <td>
+
+                                    <span class="badge badge-medium">
+                                        En tratamiento
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <!-- Caso de rescate 003 -->
+                            <tr>
+
+                                <th scope="row">RES-003</th>
+
+                                <td>Fauna silvestre</td>
+
+                                <td>Chone</td>
+
+                                <td>2026-11-05</td>
+
+                                <td>Veterinario</td>
+
+                                <td>
+
+                                    <span class="badge badge-neutral">
+                                        En adopción
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <!-- Caso de rescate 004 -->
+                            <tr>
+
+                                <th scope="row">RES-004</th>
+
+                                <td>Perro</td>
+
+                                <td>Portoviejo</td>
+
+                                <td>2026-11-07</td>
+
+                                <td>Administrador</td>
+
+                                <td>
+
+                                    <span class="badge badge-low">
+                                        Adoptado
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p class="note">
+                    Los datos presentados son ficticios y se
+                    utilizan únicamente con fines académicos.
+                </p>
+
+                <!-- Botones adaptables mediante Flexbox -->
+                <div class="button-group">
+
+                    <a href="reportar.html" class="btn btn-primary">
+                        Registrar nuevo rescate
+                    </a>
+
+                    <a href="index.html" class="btn btn-secondary">
+                        Volver al Dashboard
+                    </a>
+
+                </div>
+
             </article>
+
         </section>
 
+        <!-- Estados de los rescates -->
         <section>
+
             <h2>Estados de los rescates</h2>
 
             <article class="card">
+
                 <h3>Seguimiento de los animales</h3>
 
                 <p>
@@ -118,34 +259,57 @@
                     gestionar el seguimiento de cada caso.
                 </p>
 
-                <ul>
-                    <li>
-                        <strong>Rescatado:</strong>
-                        Animal ingresado al sistema.
-                    </li>
+                <p>
 
-                    <li>
-                        <strong>En tratamiento:</strong>
-                        Animal bajo atención veterinaria.
-                    </li>
+                    <span class="badge badge-info">
+                        Rescatado
+                    </span>
 
-                    <li>
-                        <strong>En adopción:</strong>
-                        Animal disponible para adopción.
-                    </li>
+                    Animal ingresado al sistema.
 
-                    <li>
-                        <strong>Adoptado:</strong>
-                        Proceso de adopción finalizado.
-                    </li>
-                </ul>
+                </p>
+
+                <p>
+
+                    <span class="badge badge-medium">
+                        En tratamiento
+                    </span>
+
+                    Animal bajo atención veterinaria.
+
+                </p>
+
+                <p>
+
+                    <span class="badge badge-neutral">
+                        En adopción
+                    </span>
+
+                    Animal registrado como disponible para adopción.
+
+                </p>
+
+                <p>
+
+                    <span class="badge badge-low">
+                        Adoptado
+                    </span>
+
+                    Proceso de adopción finalizado.
+
+                </p>
+
             </article>
+
         </section>
 
+        <!-- Información complementaria -->
         <section>
+
             <h2>Información del sistema</h2>
 
             <article class="card">
+
                 <h3>Gestión de rescates</h3>
 
                 <p>
@@ -160,22 +324,66 @@
                     veterinarios o administradores del refugio.
                 </p>
 
-                <p>
-                    <a href="reportar.html">
-                        Registrar un nuevo caso de rescate
-                    </a>
-                </p>
+                <a href="reportar.html" class="btn btn-primary">
+
+                    Registrar un nuevo caso de rescate
+
+                </a>
+
             </article>
+
+            <article class="card">
+
+                <h3>Diseño adaptable</h3>
+
+                <p>
+                    La página utiliza los componentes reutilizables
+                    del Design System desarrollado en la actividad 5.
+                </p>
+
+                <p>
+                    Mediante CSS Grid, Flexbox y Media Queries,
+                    los elementos se organizan de acuerdo con
+                    el tamaño de la pantalla.
+                </p>
+
+                <p>
+                    La tabla cuenta con un contenedor de
+                    desplazamiento horizontal para facilitar
+                    su consulta desde dispositivos móviles.
+                </p>
+
+            </article>
+
         </section>
 
     </main>
 
+    <!-- Pie de página -->
     <footer>
-        <p>Proyecto académico - Universidad Técnica de Manabí</p>
-        <p>Desarrollo de Sistemas Informáticos</p>
-        <p>Sistema de Control de Rescate y Adopción Animal</p>
+
+        <p>
+            Proyecto académico - Universidad Técnica de Manabí
+        </p>
+
+        <p>
+            Desarrollo de Sistemas Informáticos
+        </p>
+
+        <p>
+            Sistema de Control de Rescate y Adopción Animal
+        </p>
+
+        <p>
+            Actividad 6 - Implementación de Diseño Adaptable y Layout
+        </p>
+
+        <p>
+            Estudiante: Daniela Carlosama
+        </p>
+
     </footer>
 
 </body>
-</html>
 
+</html>

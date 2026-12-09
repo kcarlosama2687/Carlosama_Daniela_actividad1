@@ -4,32 +4,77 @@
 
 <head>
     <meta charset="UTF-8">
+
+    <!-- Actividad 6: Diseño adaptable -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Reportar Rescate - Sistema de Rescate Animal</title>
+
+    <!-- Vinculación de la librería CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="report-page">
 
+    <!-- Accesibilidad -->
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido
+    </a>
+
+    <!-- Encabezado principal -->
     <header>
+
         <h1>Sistema de Control de Rescate y Adopción Animal</h1>
-        <p>Plataforma para el registro y seguimiento de rescates.</p>
+
+        <p>
+            Plataforma para el registro y seguimiento de rescates.
+        </p>
+
     </header>
 
+    <!-- Menú de navegación responsivo -->
     <nav aria-label="Navegación principal">
+
         <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html" aria-current="page">Reportar rescate</a></li>
-            <li><a href="rescates.html">Consultar rescates</a></li>
+
+            <li>
+                <a href="index.html">
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="reportar.html" aria-current="page">
+                    Reportar rescate
+                </a>
+            </li>
+
+            <li>
+                <a href="rescates.html">
+                    Consultar rescates
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#ui-kit">
+                    Componentes UI
+                </a>
+            </li>
+
         </ul>
+
     </nav>
 
-    <main>
+    <!-- Contenido principal -->
+    <main id="contenido" class="page-layout">
 
+        <!-- Formulario de registro -->
         <section>
+
             <h2>Formulario de Registro de Rescate</h2>
 
             <article class="card">
+
                 <h3>Registrar un nuevo animal rescatado</h3>
 
                 <p>
@@ -37,140 +82,374 @@
                     un animal que se encuentre en situación de riesgo.
                 </p>
 
-                <form action="#" method="get">
+                <p class="note">
+                    Todos los campos del formulario son obligatorios.
+                </p>
 
+                <form action="#" method="get" class="report-form">
+
+                    <!-- Datos del reportante -->
                     <fieldset>
+
                         <legend>Datos del reportante</legend>
 
-                        <p>
-                            <label for="nombre">Nombre completo:</label>
-                            <input class="form-control" type="text" id="nombre"
-                                   name="nombre" required minlength="3">
-                        </p>
+                        <!-- Distribución adaptable mediante CSS Grid -->
+                        <div class="form-grid">
 
-                        <p>
-                            <label for="correo">Correo electrónico:</label>
-                            <input class="form-control" type="email" id="correo"
-                                   name="correo" required>
-                        </p>
+                            <p class="field">
 
-                        <p>
-                            <label for="telefono">Teléfono:</label>
-                            <input class="form-control" type="tel" id="telefono"
-                                   name="telefono"
-                                   pattern="[0-9]{10}" maxlength="10"
-                                   title="Ingrese 10 dígitos numéricos"
-                                   required>
-                        </p>
+                                <label for="nombre">
+                                    Nombre completo:
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nombre"
+                                    name="nombre"
+                                    class="form-control"
+                                    placeholder="Ingrese su nombre"
+                                    minlength="3"
+                                    required>
+
+                            </p>
+
+                            <p class="field">
+
+                                <label for="correo">
+                                    Correo electrónico:
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="correo"
+                                    name="correo"
+                                    class="form-control"
+                                    placeholder="ejemplo@correo.com"
+                                    required>
+
+                            </p>
+
+                            <p class="field full-width">
+
+                                <label for="telefono">
+                                    Teléfono:
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="telefono"
+                                    name="telefono"
+                                    class="form-control"
+                                    placeholder="0999999999"
+                                    maxlength="10"
+                                    pattern="[0-9]{10}"
+                                    title="Ingrese 10 dígitos numéricos"
+                                    required>
+
+                            </p>
+
+                        </div>
+
                     </fieldset>
 
+                    <!-- Datos del animal -->
                     <fieldset>
+
                         <legend>Datos del animal rescatado</legend>
 
-                        <p>
-                            <label for="titulo">
-                                Título del caso o nombre provisional:
-                            </label>
-                            <input class="form-control" type="text" id="titulo"
-                                   name="titulo" minlength="3" required>
-                        </p>
+                        <div class="form-grid">
 
-                        <p>
-                            <label for="especie">Especie del animal:</label>
+                            <p class="field">
 
-                            <select class="form-control" id="especie" name="especie" required>
-                                <option value="">Seleccione una especie</option>
-                                <option value="perro">Perro</option>
-                                <option value="gato">Gato</option>
-                                <option value="fauna">Fauna silvestre</option>
-                            </select>
-                        </p>
+                                <label for="titulo">
+                                    Título del caso o nombre provisional:
+                                </label>
 
-                        <p>
-                            <label for="ubicacion">Ubicación del rescate:</label>
-                            <input class="form-control" type="text" id="ubicacion"
-                                   name="ubicacion" minlength="5" required>
-                        </p>
+                                <input
+                                    type="text"
+                                    id="titulo"
+                                    name="titulo"
+                                    class="form-control"
+                                    placeholder="Nombre del caso"
+                                    minlength="3"
+                                    required>
 
-                        <p>
-                            <label for="fecha">Fecha del reporte:</label>
-                            <input class="form-control" type="date" id="fecha"
-                                   name="fecha" required>
-                        </p>
-
-                        <fieldset>
-                            <legend>Nivel de urgencia médica</legend>
-
-                            <p>
-                                <input type="radio" id="alta"
-                                       name="urgencia" value="alta" required>
-                                <label for="alta">Alta</label>
                             </p>
 
-                            <p>
-                                <input type="radio" id="media"
-                                       name="urgencia" value="media">
-                                <label for="media">Media</label>
+                            <p class="field">
+
+                                <label for="especie">
+                                    Especie del animal:
+                                </label>
+
+                                <select
+                                    id="especie"
+                                    name="especie"
+                                    class="form-control"
+                                    required>
+
+                                    <option value="">
+                                        Seleccione una especie
+                                    </option>
+
+                                    <option value="perro">
+                                        Perro
+                                    </option>
+
+                                    <option value="gato">
+                                        Gato
+                                    </option>
+
+                                    <option value="fauna">
+                                        Fauna silvestre
+                                    </option>
+
+                                    <option value="otro">
+                                        Otro
+                                    </option>
+
+                                </select>
+
                             </p>
 
-                            <p>
-                                <input type="radio" id="baja"
-                                       name="urgencia" value="baja">
-                                <label for="baja">Baja</label>
+                            <p class="field">
+
+                                <label for="ubicacion">
+                                    Ubicación del rescate:
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="ubicacion"
+                                    name="ubicacion"
+                                    class="form-control"
+                                    placeholder="Ciudad, sector o dirección"
+                                    minlength="5"
+                                    required>
+
                             </p>
-                        </fieldset>
 
-                        <p>
-                            <label for="descripcion">
-                                Descripción detallada del estado del animal:
-                            </label>
-                        </p>
+                            <p class="field">
 
-                        <p>
-                            <textarea class="form-control" id="descripcion"
-                                      name="descripcion"
-                                      rows="6" cols="45"
-                                      minlength="10" required
-                                      placeholder="Describa cómo encontró al animal, su estado físico y las condiciones del rescate."></textarea>
-                        </p>
+                                <label for="fecha">
+                                    Fecha del reporte:
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="fecha"
+                                    name="fecha"
+                                    class="form-control"
+                                    required>
+
+                            </p>
+
+                            <!-- Nivel de urgencia -->
+                            <fieldset class="urgency-group full-width">
+
+                                <legend>
+                                    Nivel de urgencia médica
+                                </legend>
+
+                                <p>
+
+                                    <input
+                                        type="radio"
+                                        id="alta"
+                                        name="urgencia"
+                                        value="alta"
+                                        required>
+
+                                    <label for="alta" class="badge badge-high">
+                                        Alta
+                                    </label>
+
+                                </p>
+
+                                <p>
+
+                                    <input
+                                        type="radio"
+                                        id="media"
+                                        name="urgencia"
+                                        value="media">
+
+                                    <label for="media" class="badge badge-medium">
+                                        Media
+                                    </label>
+
+                                </p>
+
+                                <p>
+
+                                    <input
+                                        type="radio"
+                                        id="baja"
+                                        name="urgencia"
+                                        value="baja">
+
+                                    <label for="baja" class="badge badge-low">
+                                        Baja
+                                    </label>
+
+                                </p>
+
+                            </fieldset>
+
+                            <!-- Descripción del rescate -->
+                            <p class="field full-width">
+
+                                <label for="descripcion">
+                                    Descripción detallada del estado del animal:
+                                </label>
+
+                                <textarea
+                                    id="descripcion"
+                                    name="descripcion"
+                                    class="form-control"
+                                    rows="6"
+                                    minlength="10"
+                                    placeholder="Describa cómo encontró al animal, su estado físico y las condiciones del rescate."
+                                    required></textarea>
+
+                            </p>
+
+                        </div>
 
                     </fieldset>
 
-                    <p>
-                        <button type="submit" class="btn btn-primary">Enviar reporte</button>
-                        <button type="reset" class="btn btn-danger">Limpiar formulario</button>
+                    <!-- Botones adaptables mediante Flexbox -->
+                    <div class="button-group">
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary">
+
+                            Enviar reporte
+
+                        </button>
+
+                        <button
+                            type="reset"
+                            class="btn btn-danger">
+
+                            Limpiar formulario
+
+                        </button>
+
+                    </div>
+
+                    <p class="note">
+                        Formulario demostrativo desarrollado con fines
+                        académicos. No almacena información en una
+                        base de datos. Utilice únicamente datos ficticios.
                     </p>
 
                 </form>
+
             </article>
+
         </section>
 
-        <section>
+        <!-- Panel de información complementaria -->
+        <section class="support-panel">
+
             <h2>Información importante</h2>
 
             <article class="card">
+
                 <h3>Seguimiento de los rescates</h3>
+
                 <p>
                     El sistema contempla cuatro estados para
-                    el seguimiento de los animales:
-                    Rescatado, En tratamiento, En adopción y Adoptado.
+                    el seguimiento de los animales rescatados.
                 </p>
 
                 <p>
-                    <a href="rescates.html">
-                        Consultar listado de rescates
-                    </a>
+                    <span class="badge badge-info">
+                        Rescatado
+                    </span>
                 </p>
+
+                <p>
+                    <span class="badge badge-medium">
+                        En tratamiento
+                    </span>
+                </p>
+
+                <p>
+                    <span class="badge badge-neutral">
+                        En adopción
+                    </span>
+                </p>
+
+                <p>
+                    <span class="badge badge-low">
+                        Adoptado
+                    </span>
+                </p>
+
+                <a href="rescates.html" class="btn btn-secondary">
+                    Consultar rescates
+                </a>
+
             </article>
+
+            <!-- Información sobre urgencias -->
+            <article class="card">
+
+                <h3>Niveles de urgencia</h3>
+
+                <p>
+                    <span class="badge badge-high">Alta</span>
+                    Requiere atención inmediata.
+                </p>
+
+                <p>
+                    <span class="badge badge-medium">Media</span>
+                    Requiere evaluación o seguimiento.
+                </p>
+
+                <p>
+                    <span class="badge badge-low">Baja</span>
+                    El animal se encuentra aparentemente estable.
+                </p>
+
+            </article>
+
+            <!-- Información del diseño responsivo -->
+            <article class="card">
+
+                <h3>Diseño adaptable</h3>
+
+                <p>
+                    El formulario utiliza componentes reutilizables
+                    del UI Kit, CSS Grid, Flexbox y Media Queries
+                    para facilitar su visualización en computadoras,
+                    tablets y dispositivos móviles.
+                </p>
+
+            </article>
+
         </section>
 
     </main>
 
+    <!-- Pie de página -->
     <footer>
+
         <p>Proyecto académico - Universidad Técnica de Manabí</p>
+
         <p>Desarrollo de Sistemas Informáticos</p>
+
         <p>Sistema de Control de Rescate y Adopción Animal</p>
+
+        <p>Actividad 6 - Implementación de Diseño Adaptable y Layout</p>
+
+        <p>Estudiante: Daniela Carlosama</p>
+
     </footer>
 
 </body>
+
 </html>
